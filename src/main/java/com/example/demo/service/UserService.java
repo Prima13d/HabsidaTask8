@@ -1,7 +1,7 @@
-package web.service;
+package com.example.demo.service;
 
 import org.springframework.stereotype.Service;
-import web.model.User;
+import com.example.demo.model.User;
 import java.util.List;
 
 

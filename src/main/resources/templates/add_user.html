@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add User</title>
+</head>
+<body>
+    <h2>Add New User</h2>
+
+    <form th:action="@{/users/add}" method="post">
+        <label>First name:</label>
+        <input type="text" name="userFirstName" required><br>
+
+        <label>Family name:</label>
+        <input type="text" name="userFamilyName" required><br>
+
+        <button type="submit">Save</button>
+    </form>
+
+    <a th:href="@{/users}">
+     <button>Back to Users List</button>
+    </a>
+</body>
+</html>

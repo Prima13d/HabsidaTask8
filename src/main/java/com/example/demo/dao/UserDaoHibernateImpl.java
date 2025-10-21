@@ -1,11 +1,10 @@
-package web.dao;
+package com.example.demo.dao;
 
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.PersistenceContext;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
-import web.model.User;
-
-import javax.persistence.EntityManager;
-import javax.persistence.PersistenceContext;
+import com.example.demo.model.User;
 import java.util.List;
 
 @Repository
